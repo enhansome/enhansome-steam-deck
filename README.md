@@ -101,13 +101,13 @@ Choose what you find more suitable for you:
 
 ## Software
 
-* [Distrobox](https://github.com/89luca89/distrobox) ⭐ 13,146 | 🐛 153 | 🌐 Go | 📅 2026-11-27 - Use any Linux distribution inside your terminal.
+* [Distrobox](https://github.com/89luca89/distrobox) ⭐ 13,150 | 🐛 150 | 🌐 Go | 📅 2026-12-01 - Use any Linux distribution inside your terminal.
 * [SteamTinkerLaunch](https://github.com/sonic2kk/steamtinkerlaunch) ⭐ 2,869 | 🐛 100 | 🌐 Shell | 📅 2025-12-27 - Advanced game launch customization and tweaking.
-* [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager) ⭐ 2,632 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-30 - An app for managing ROMs in Steam.
+* [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager) ⭐ 2,632 | 🐛 29 | 🌐 TypeScript | 📅 2026-12-01 - An app for managing ROMs in Steam.
 * [Protontricks](https://github.com/Matoking/protontricks) ⭐ 2,346 | 🐛 100 | 🌐 Python | 📅 2026-11-28 - Configure Proton prefixes for Steam games.
 * [BoilR](https://github.com/PhilipK/BoilR) ⭐ 1,945 | 🐛 68 | 🌐 Rust | 📅 2026-11-30 - Synchronize non-Steam games with your Steam library.
-* [Flatseal](https://github.com/tchx84/Flatseal) ⭐ 1,830 | 🐛 100 | 🌐 JavaScript | 📅 2026-11-22 - Manage Flatpak permissions with a GUI.
-* [GOverlay](https://github.com/benjamimgois/goverlay) ⭐ 1,636 | 🐛 97 | 🌐 Pascal | 📅 2026-11-30 - Graphical UI for MangoHud configuration.
+* [Flatseal](https://github.com/tchx84/Flatseal) ⭐ 1,832 | 🐛 100 | 🌐 JavaScript | 📅 2026-11-22 - Manage Flatpak permissions with a GUI.
+* [GOverlay](https://github.com/benjamimgois/goverlay) ⭐ 1,643 | 🐛 98 | 🌐 Pascal | 📅 2026-12-02 - Graphical UI for MangoHud configuration.
 * [Clover](https://github.com/ryanrudolfoba/SteamDeck-Clover-dualboot) ⭐ 770 | 🐛 11 | 🌐 Shell | 📅 2026-09-08 - Graphical boot manager for the Steam Deck.
 * [SteamGridDB Manager](https://github.com/SteamGridDB/steamgriddb-manager) ⚠️ Archived - Apply artwork for non-Steam games automatically.
 * [rwfus](https://github.com/ValShaped/rwfus) ⭐ 257 | 🐛 3 | 🌐 Shell | 📅 2024-06-24 - Read and write OverlayFS for Steam Deck.
@@ -120,10 +120,10 @@ Choose what you find more suitable for you:
 
 ## Performance
 
-* [MangoHud](https://github.com/flightlessmango/MangoHud) ⭐ 9,285 | 🐛 351 | 🌐 C | 📅 2026-11-30 - Vulkan/OpenGL performance overlay (FPS, temps, CPU/GPU usage).
-* [Gamescope](https://github.com/ValveSoftware/gamescope) ⭐ 5,249 | 🐛 1,017 | 🌐 C++ | 📅 2026-11-30 - Micro-compositor for resolution scaling, frame limiting, and latency improvements.
+* [MangoHud](https://github.com/flightlessmango/MangoHud) ⭐ 9,288 | 🐛 354 | 🌐 C | 📅 2026-12-02 - Vulkan/OpenGL performance overlay (FPS, temps, CPU/GPU usage).
+* [Gamescope](https://github.com/ValveSoftware/gamescope) ⭐ 5,256 | 🐛 1,017 | 🌐 C++ | 📅 2026-11-30 - Micro-compositor for resolution scaling, frame limiting, and latency improvements.
 * [PowerTools](https://github.com/NGnius/PowerTools) ⚠️ Archived - Decky plugin for advanced CPU, GPU, and power management.
-* [SimpleDeckyTDP](https://github.com/aarron-lee/SimpleDeckyTDP) ⭐ 307 | 🐛 21 | 🌐 Python | 📅 2026-11-30 - Decky plugin with simplified TDP controls for Steam Deck.
+* [SimpleDeckyTDP](https://github.com/aarron-lee/SimpleDeckyTDP) ⭐ 308 | 🐛 21 | 🌐 Python | 📅 2026-11-30 - Decky plugin with simplified TDP controls for Steam Deck.
 * [ShareDeck](https://sharedeck.games/) - Community database of Steam Deck performance settings for games.
 * [HandheldHQ](https://handheldhq.io/device/steam-deck-oled/) - Per-game Steam Deck settings cross-checked from multiple guides, with tested FPS and battery.
 
@@ -139,31 +139,31 @@ Choose what you find more suitable for you:
 
 ## Emulation
 
-* [shadPS4](https://github.com/shadps4-emu/shadPS4) ⭐ 34,424 | 🐛 337 | 🌐 C++ | 📅 2026-11-30 - PS4 Emulator.
-* [RPCS3](https://github.com/RPCS3/rpcs3) ⭐ 20,554 | 🐛 1,070 | 🌐 C++ | 📅 2026-11-30 - PS3 Emulator.
-* [PCSX2](https://github.com/PCSX2/pcsx2) ⭐ 16,197 | 🐛 816 | 🌐 C++ | 📅 2026-11-30 - PS2 Emulator.
-* [Dolphin](https://github.com/dolphin-emu/dolphin) ⭐ 15,920 | 🐛 501 | 🌐 C++ | 📅 2026-11-29 - Gamecube/Wii Emulator.
-* [PPSSPP](https://github.com/hrydgard/ppsspp) ⭐ 15,029 | 🐛 740 | 🌐 C++ | 📅 2026-11-30 - PSP Emulator.
-* [RetroArch](https://github.com/libretro/RetroArch) ⭐ 14,749 | 🐛 2,969 | 🌐 C | 📅 2026-11-30 - Frontend for emulators, game engines and media players.
-* [DuckStation](https://github.com/stenzek/duckstation) ⭐ 11,097 | 🐛 73 | 🌐 C++ | 📅 2026-11-30 - Fast and accurate PlayStation 1 emulator.
-* [MAME](https://github.com/mamedev/mame) ⭐ 10,766 | 🐛 1,071 | 🌐 C++ | 📅 2026-11-30 - Arcade machine emulator.
-* [Cemu](https://github.com/cemu-project/Cemu) ⭐ 10,273 | 🐛 417 | 🌐 C++ | 📅 2026-11-30 - Wii U emulator with excellent compatibility.
-* [Vita3K](https://github.com/Vita3K/Vita3K) ⭐ 6,024 | 🐛 224 | 🌐 C++ | 📅 2026-11-30 - PS Vita Emulator.
-* [melonDS](https://github.com/melonDS-emu/melonDS) ⭐ 5,254 | 🐛 1,093 | 🌐 C++ | 📅 2026-11-22 - Nintendo DS emulator with local multiplayer support.
-* [xemu](https://github.com/xemu-project/xemu) ⭐ 4,334 | 🐛 965 | 🌐 C | 📅 2026-11-29 - Xbox Emulator.
-* [DeSmuME](https://github.com/TASEmulators/desmume) ⭐ 3,706 | 🐛 100 | 🌐 C++ | 📅 2026-11-22 - Nintendo DS Emulator.
-* [EmuDeck](https://github.com/dragoonDorise/EmuDeck) ⭐ 3,551 | 🐛 103 | 🌐 Shell | 📅 2026-11-27 - Emulator configurator.
-* [Flycast](https://github.com/flyinghead/flycast) ⭐ 2,689 | 🐛 331 | 🌐 C++ | 📅 2026-11-29 - Sega Dreamcast/Naomi emulator.
-* [bsnes](https://github.com/bsnes-emu/bsnes) ⭐ 2,027 | 🐛 160 | 🌐 C++ | 📅 2026-11-25 - SNES Emulator.
-* [RetroDECK](https://github.com/XargonWan/RetroDECK) ⭐ 1,327 | 🐛 278 | 🌐 Shell | 📅 2026-11-13 - All-in-one sandboxed application to play your retro games.
+* [shadPS4](https://github.com/shadps4-emu/shadPS4) ⭐ 34,434 | 🐛 344 | 🌐 C++ | 📅 2026-11-30 - PS4 Emulator.
+* [RPCS3](https://github.com/RPCS3/rpcs3) ⭐ 20,561 | 🐛 1,073 | 🌐 C++ | 📅 2026-12-01 - PS3 Emulator.
+* [PCSX2](https://github.com/PCSX2/pcsx2) ⭐ 16,208 | 🐛 822 | 🌐 C++ | 📅 2026-12-02 - PS2 Emulator.
+* [Dolphin](https://github.com/dolphin-emu/dolphin) ⭐ 15,925 | 🐛 504 | 🌐 C++ | 📅 2026-11-29 - Gamecube/Wii Emulator.
+* [PPSSPP](https://github.com/hrydgard/ppsspp) ⭐ 15,032 | 🐛 745 | 🌐 C++ | 📅 2026-12-02 - PSP Emulator.
+* [RetroArch](https://github.com/libretro/RetroArch) ⭐ 14,761 | 🐛 2,971 | 🌐 C | 📅 2026-12-02 - Frontend for emulators, game engines and media players.
+* [DuckStation](https://github.com/stenzek/duckstation) ⭐ 11,103 | 🐛 73 | 🌐 C++ | 📅 2026-12-01 - Fast and accurate PlayStation 1 emulator.
+* [MAME](https://github.com/mamedev/mame) ⭐ 10,776 | 🐛 1,080 | 🌐 C++ | 📅 2026-12-02 - Arcade machine emulator.
+* [Cemu](https://github.com/cemu-project/Cemu) ⭐ 10,278 | 🐛 421 | 🌐 C++ | 📅 2026-11-30 - Wii U emulator with excellent compatibility.
+* [Vita3K](https://github.com/Vita3K/Vita3K) ⭐ 6,028 | 🐛 230 | 🌐 C++ | 📅 2026-12-02 - PS Vita Emulator.
+* [melonDS](https://github.com/melonDS-emu/melonDS) ⭐ 5,259 | 🐛 1,094 | 🌐 C++ | 📅 2026-11-22 - Nintendo DS emulator with local multiplayer support.
+* [xemu](https://github.com/xemu-project/xemu) ⭐ 4,340 | 🐛 960 | 🌐 C | 📅 2026-12-01 - Xbox Emulator.
+* [DeSmuME](https://github.com/TASEmulators/desmume) ⭐ 3,707 | 🐛 100 | 🌐 C++ | 📅 2026-11-22 - Nintendo DS Emulator.
+* [EmuDeck](https://github.com/dragoonDorise/EmuDeck) ⭐ 3,550 | 🐛 103 | 🌐 Shell | 📅 2026-11-27 - Emulator configurator.
+* [Flycast](https://github.com/flyinghead/flycast) ⭐ 2,692 | 🐛 331 | 🌐 C++ | 📅 2026-12-01 - Sega Dreamcast/Naomi emulator.
+* [bsnes](https://github.com/bsnes-emu/bsnes) ⭐ 2,029 | 🐛 159 | 🌐 C++ | 📅 2026-12-02 - SNES Emulator.
+* [RetroDECK](https://github.com/XargonWan/RetroDECK) ⭐ 1,328 | 🐛 278 | 🌐 Shell | 📅 2026-11-13 - All-in-one sandboxed application to play your retro games.
 * [EmulationStation DE](https://gitlab.com/es-de/emulationstation-de) - Frontend for browsing and launching games from various collections.
 
 ## Launcher
 
-* [Prism Launcher](https://github.com/PrismLauncher/PrismLauncher) ⭐ 11,259 | 🐛 648 | 🌐 C++ | 📅 2026-11-30 - Minecraft launcher with mod support.
-* [Bottles](https://github.com/bottlesdevs/Bottles) ⭐ 9,119 | 🐛 27 | 🌐 Python | 📅 2026-11-30 - Run Windows software and games under Linux.
+* [Prism Launcher](https://github.com/PrismLauncher/PrismLauncher) ⭐ 11,265 | 🐛 639 | 🌐 C++ | 📅 2026-12-02 - Minecraft launcher with mod support.
+* [Bottles](https://github.com/bottlesdevs/Bottles) ⭐ 9,125 | 🐛 28 | 🌐 Python | 📅 2026-12-01 - Run Windows software and games under Linux.
 * [Legendary](https://github.com/derrod/legendary) ⭐ 5,373 | 🐛 119 | 🌐 Python | 📅 2026-11-04 - CLI launcher for Epic Games Store.
-* [NonSteamLaunchers](https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck) ⭐ 4,451 | 🐛 159 | 🌐 Python | 📅 2026-11-29 - Automatic installation of the most popular launchers.
+* [NonSteamLaunchers](https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck) ⭐ 4,451 | 🐛 160 | 🌐 Python | 📅 2026-11-29 - Automatic installation of the most popular launchers.
 * [Minigalaxy](https://github.com/sharkwouter/minigalaxy) ⭐ 1,332 | 🐛 86 | 🌐 Python | 📅 2026-11-03 - Lightweight GOG client for Linux.
 * [Lutris](https://lutris.net/) - Open gaming platform.
 * [Heroic](https://heroicgameslauncher.com/) - Epic Games and GOG launcher.
@@ -171,30 +171,30 @@ Choose what you find more suitable for you:
 
 ## Remote
 
-* [LocalSend](https://github.com/localsend/localsend) ⭐ 101,632 | 🐛 1,064 | 🌐 Dart | 📅 2026-11-24 - Open source app to share files between devices over your local network.
-* [Sunshine](https://github.com/LizardByte/Sunshine) ⭐ 44,139 | 🐛 189 | 🌐 C++ | 📅 2026-11-30 - Self-hosted game stream host (pairs with Moonlight).
-* [Moonlight](https://github.com/moonlight-stream/moonlight-qt) ⭐ 19,878 | 🐛 595 | 🌐 C++ | 📅 2026-11-30 - Stream games from PC with NVIDIA GPU.
-* [KDE Connect](https://github.com/KDE/kdeconnect-kde) ⭐ 4,210 | 🐛 0 | 🌐 C++ | 📅 2026-11-30 - Multi-platform app that allows your devices to communicate.
-* [Greenlight](https://github.com/unknownskl/greenlight) ⭐ 3,013 | 🐛 265 | 🌐 TypeScript | 📅 2026-11-30 - An open source client for streaming Xbox Cloud and Xbox Home.
+* [LocalSend](https://github.com/localsend/localsend) ⭐ 101,840 | 🐛 1,071 | 🌐 Dart | 📅 2026-11-24 - Open source app to share files between devices over your local network.
+* [Sunshine](https://github.com/LizardByte/Sunshine) ⭐ 44,211 | 🐛 185 | 🌐 C++ | 📅 2026-12-02 - Self-hosted game stream host (pairs with Moonlight).
+* [Moonlight](https://github.com/moonlight-stream/moonlight-qt) ⭐ 19,907 | 🐛 597 | 🌐 C++ | 📅 2026-11-30 - Stream games from PC with NVIDIA GPU.
+* [KDE Connect](https://github.com/KDE/kdeconnect-kde) ⭐ 4,215 | 🐛 0 | 🌐 C++ | 📅 2026-12-02 - Multi-platform app that allows your devices to communicate.
+* [Greenlight](https://github.com/unknownskl/greenlight) ⭐ 3,015 | 🐛 265 | 🌐 TypeScript | 📅 2026-11-30 - An open source client for streaming Xbox Cloud and Xbox Home.
 * [Chiaki](https://git.sr.ht/~thestr4ng3r/chiaki) - Free and open source software client for PlayStation 4 and PlayStation 5 Remote Play.
 * [Steam Link](https://store.steampowered.com/app/353380/Steam_Link/) - Extend your Steam gaming experience to more devices.
 * [Parsec](https://parsec.app/) - Low-latency game streaming and co-op gaming.
 
 ## File Management
 
-* [Syncthing](https://github.com/syncthing/syncthing) ⭐ 91,078 | 🐛 406 | 🌐 Go | 📅 2026-11-30 - Open source continuous file synchronization.
+* [Syncthing](https://github.com/syncthing/syncthing) ⭐ 91,143 | 🐛 409 | 🌐 Go | 📅 2026-12-01 - Open source continuous file synchronization.
 * [OpenCloudSaves](https://github.com/DavidDeSimone/OpenCloudSaves) ⚠️ Archived - A tool used for syncing your save games across your devices.
 * [Deck Drive Manager](https://deckdrivemanager.com/) - Copy PC games from PC to Steam Deck drives.
 
 ## Storage Management
 
 * [CompSize](https://github.com/kilobyte/compsize) ⭐ 421 | 🐛 23 | 🌐 C | 📅 2023-12-25 - Check btrfs compression ratios on Steam Deck.
-* [Storage Cleaner](https://github.com/mcarlucci/decky-storage-cleaner) ⭐ 86 | 🐛 7 | 🌐 TypeScript | 📅 2024-10-08 - Decky plugin to clean shader cache and temporary files.
+* [Storage Cleaner](https://github.com/mcarlucci/decky-storage-cleaner) ⭐ 87 | 🐛 7 | 🌐 TypeScript | 📅 2024-10-08 - Decky plugin to clean shader cache and temporary files.
 
 ## Utility
 
-* [Ludusavi](https://github.com/mtkennerly/ludusavi) ⭐ 6,636 | 🐛 67 | 🌐 Rust | 📅 2026-11-09 - Backup tool for PC game saves.
-* [Cryoutilities](https://github.com/CryoByte33/steam-deck-utilities) ⭐ 3,541 | 🐛 68 | 🌐 Go | 📅 2024-02-04 - Scripts and utilities to improve performance and manage storage.
+* [Ludusavi](https://github.com/mtkennerly/ludusavi) ⭐ 6,641 | 🐛 67 | 🌐 Rust | 📅 2026-11-09 - Backup tool for PC game saves.
+* [Cryoutilities](https://github.com/CryoByte33/steam-deck-utilities) ⭐ 3,540 | 🐛 68 | 🌐 Go | 📅 2024-02-04 - Scripts and utilities to improve performance and manage storage.
 * [Steam Deck Shader Cache Killer](https://github.com/scawp/Steam-Deck.Shader-Cache-Killer) ⭐ 496 | 🐛 20 | 🌐 Shell | 📅 2024-07-08 - Script to purge Steam Deck shader cache.
 * [Shortix](https://github.com/Jannomag/shortix) ⭐ 163 | 🐛 4 | 🌐 Shell | 📅 2024-12-22 - A script that creates human readable symlinks for Proton game prefixes.
 
@@ -206,13 +206,13 @@ Choose what you find more suitable for you:
 
 ## Plugin
 
-* [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) ⭐ 7,555 | 🐛 132 | 🌐 TypeScript | 📅 2026-11-22 - Plugin launcher.
-* [SteamGridDB Plugin](https://github.com/SteamGridDB/decky-steamgriddb) ⭐ 332 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-26 - Browse and apply custom game artwork directly from Steam Deck.
-* [VibrantDeck](https://github.com/libvibrant/vibrantDeck) ⭐ 155 | 🐛 26 | 🌐 TypeScript | 📅 2026-11-30 - Control display saturation and vibrance.
+* [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) ⭐ 7,561 | 🐛 132 | 🌐 TypeScript | 📅 2026-11-22 - Plugin launcher.
+* [SteamGridDB Plugin](https://github.com/SteamGridDB/decky-steamgriddb) ⭐ 333 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-26 - Browse and apply custom game artwork directly from Steam Deck.
+* [VibrantDeck](https://github.com/libvibrant/vibrantDeck) ⭐ 155 | 🐛 26 | 🌐 TypeScript | 📅 2026-12-01 - Control display saturation and vibrance.
 * [Pause Games](https://github.com/popsUlfr/SDH-PauseGames) ⭐ 122 | 🐛 25 | 🌐 TypeScript | 📅 2024-07-21 - Pause any game, even those without native pause functionality.
-* [HLTB for Deck](https://github.com/hulkrelax/hltb-for-deck) ⭐ 70 | 🐛 18 | 🌐 TypeScript | 📅 2024-06-20 - How Long to Beat integration showing game completion times.
-* [AutoFlatpaks](https://github.com/jurassicplayer/decky-autoflatpaks) ⭐ 50 | 🐛 11 | 🌐 TypeScript | 📅 2026-01-02 - Automatically update Flatpak applications.
-* [AutoSuspend](https://github.com/jurassicplayer/decky-autosuspend) ⭐ 21 | 🐛 13 | 🌐 TypeScript | 📅 2025-12-25 - Automatically suspend Steam Deck after inactivity period.
+* [HLTB for Deck](https://github.com/hulkrelax/hltb-for-deck) ⭐ 71 | 🐛 18 | 🌐 TypeScript | 📅 2024-06-20 - How Long to Beat integration showing game completion times.
+* [AutoFlatpaks](https://github.com/jurassicplayer/decky-autoflatpaks) ⭐ 51 | 🐛 11 | 🌐 TypeScript | 📅 2026-01-02 - Automatically update Flatpak applications.
+* [AutoSuspend](https://github.com/jurassicplayer/decky-autosuspend) ⭐ 22 | 🐛 13 | 🌐 TypeScript | 📅 2025-12-25 - Automatically suspend Steam Deck after inactivity period.
 * [Deckbrew Plugins](https://plugins.deckbrew.xyz) - List of Deckbrew plugins.
 * [PowerTools](https://git.ngram.ca/NG-SD-Plugins/PowerTools) - Advanced CPU, GPU, and power management.
 * [MagicPods](https://magicpods.app/steamdeck) - A magic plugin for Decky Loader that lets you control your AirPods and Beats headphones in a comfortable way.
@@ -266,4 +266,4 @@ Choose what you find more suitable for you:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
